@@ -40,7 +40,7 @@ pipeline {
             steps {
                 dir('app') {
                     withSonarQubeEnv('SonarQube') {
-                        sh 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.2141:sonar -Dsonar.projectKey=SonarQubePipeLine-AsaasAdam'
+                        sh 'mvn -B org.sonarsource.scanner.maven:sonar-maven-plugin:3.11.0.3922:sonar -Dsonar.projectKey=SonarQubePipeLine-AsaasAdam'
                     }
                 }
             }
